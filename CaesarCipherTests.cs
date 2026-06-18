@@ -8,22 +8,16 @@ namespace CaesarCipher
         [TestMethod]
         public void Encrypt_ShiftsLetterByThree()
         {
-            CaesarCipherTests cipher = new CaesarCipherTests();
+            CaesarCipher cipher = new CaesarCipher();
 
             string result = cipher.Encrypt("ABC", 3);
 
             Assert.AreEqual("DEF", result);
         }
-
-        private string Encrypt(string v1, int v2)
-        {
-            throw new NotImplementedException();
-        }
-
         [TestMethod]
         public void EncryptWrapsAroundAlphabet()
         {
-            CaesarCipherTests cipher = new CaesarCipherTests();
+            CaesarCipher cipher = new CaesarCipher();
 
             string result = cipher.Encrypt("XYZ", 3);
 
@@ -38,11 +32,7 @@ namespace CaesarCipher
 
             Assert.AreEqual("HELLO", result);
         }
-        [TestMethod]
-        public void Decrypt(string message, int key)
-        {
-            throw new NotImplementedException();
-        }
+       
         [TestMethod]
         public void Encrypt_PreservesSpaces()
         {
